@@ -1,0 +1,1218 @@
+{
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce RTX 4060 Ti",
+    "torch_version": "2.10.0+cu126"
+  },
+  "dataset": {
+    "corner_train": 2000,
+    "corner_val": 240,
+    "bubble_train_sheets": 260,
+    "bubble_train_patches": 62400,
+    "bubble_val_patches": 9600,
+    "test_sheets": 300,
+    "test_bubbles": 72000
+  },
+  "training": {
+    "corner_fc": {
+      "name": "CornerNet-FC",
+      "params": 512624,
+      "best_val_err_px_768": 6.424,
+      "train_seconds": 70.79,
+      "history": {
+        "train_loss": [
+          0.091878,
+          0.05228,
+          0.047159,
+          0.030523,
+          0.018423,
+          0.017124,
+          0.012607,
+          0.011653,
+          0.0115,
+          0.010664,
+          0.008712,
+          0.007563,
+          0.007701,
+          0.006826,
+          0.00714,
+          0.005533,
+          0.005657,
+          0.006111,
+          0.005418,
+          0.004672,
+          0.004426,
+          0.00445,
+          0.003914,
+          0.003219,
+          0.003262,
+          0.003284,
+          0.003166,
+          0.002535,
+          0.002473,
+          0.002623,
+          0.002362,
+          0.002245,
+          0.002217,
+          0.001992,
+          0.00201,
+          0.001984
+        ],
+        "val_err_px_768": [
+          67.436,
+          81.073,
+          55.514,
+          41.558,
+          50.323,
+          25.602,
+          23.248,
+          30.471,
+          28.12,
+          27.042,
+          18.039,
+          20.134,
+          16.498,
+          19.651,
+          13.908,
+          14.567,
+          17.976,
+          18.204,
+          18.758,
+          12.594,
+          24.237,
+          10.932,
+          10.741,
+          10.906,
+          9.604,
+          10.327,
+          8.271,
+          8.125,
+          8.061,
+          8.162,
+          7.454,
+          7.806,
+          7.221,
+          6.681,
+          6.49,
+          6.424
+        ]
+      }
+    },
+    "corner_dsnt": {
+      "name": "CornerNet-DSNT",
+      "params": 1125416,
+      "best_val_err_px_768": 3.081,
+      "train_seconds": 129.08,
+      "history": {
+        "train_loss": [
+          0.128712,
+          0.018444,
+          0.006984,
+          0.004506,
+          0.003071,
+          0.002222,
+          0.00183,
+          0.001623,
+          0.001258,
+          0.001099,
+          0.001003,
+          0.000902,
+          0.000822,
+          0.000792,
+          0.000761,
+          0.000675,
+          0.000665,
+          0.000603,
+          0.000606,
+          0.0006,
+          0.000579,
+          0.000562,
+          0.000523,
+          0.000516,
+          0.000512,
+          0.000488,
+          0.000485,
+          0.000471,
+          0.000459,
+          0.00045,
+          0.000449,
+          0.000448,
+          0.000446,
+          0.00044,
+          0.000438,
+          0.000437
+        ],
+        "val_err_px_768": [
+          26.825,
+          10.05,
+          7.814,
+          6.64,
+          6.52,
+          5.442,
+          5.75,
+          5.689,
+          4.288,
+          4.864,
+          4.256,
+          4.051,
+          3.96,
+          4.07,
+          3.555,
+          3.384,
+          3.414,
+          3.509,
+          3.396,
+          3.661,
+          3.75,
+          3.436,
+          3.442,
+          3.701,
+          3.314,
+          3.209,
+          3.328,
+          3.19,
+          3.424,
+          3.246,
+          3.081,
+          3.231,
+          3.307,
+          3.197,
+          3.223,
+          3.254
+        ]
+      }
+    },
+    "bubble_plain": {
+      "name": "BubbleCNN-Plain",
+      "params": 23668,
+      "best_val_macro_f1": 0.993,
+      "train_seconds": 40.47,
+      "history": {
+        "train_loss": [
+          0.46632,
+          0.22241,
+          0.15747,
+          0.12797,
+          0.10886,
+          0.09218,
+          0.08578,
+          0.07297,
+          0.07579,
+          0.06783,
+          0.0647,
+          0.05749,
+          0.05509,
+          0.05406,
+          0.04826,
+          0.04762,
+          0.0469,
+          0.04331,
+          0.04101,
+          0.0408,
+          0.04033,
+          0.03802,
+          0.0376,
+          0.03627
+        ],
+        "val_acc": [
+          0.30031,
+          0.80427,
+          0.9776,
+          0.2775,
+          0.93729,
+          0.99521,
+          0.99094,
+          0.4425,
+          0.95385,
+          0.99552,
+          0.59281,
+          0.63177,
+          0.99479,
+          0.97313,
+          0.99625,
+          0.7824,
+          0.99521,
+          0.9975,
+          0.99615,
+          0.99656,
+          0.99604,
+          0.99667,
+          0.99542,
+          0.99698
+        ],
+        "val_macro_f1": [
+          0.40035,
+          0.66322,
+          0.92605,
+          0.462,
+          0.88567,
+          0.9866,
+          0.97436,
+          0.62742,
+          0.91164,
+          0.98774,
+          0.69751,
+          0.71438,
+          0.98617,
+          0.94111,
+          0.99006,
+          0.7797,
+          0.98703,
+          0.993,
+          0.98955,
+          0.99083,
+          0.98973,
+          0.99092,
+          0.98798,
+          0.99215
+        ]
+      }
+    },
+    "bubble_senet": {
+      "name": "BubbleSE-Net",
+      "params": 201312,
+      "best_val_macro_f1": 0.99972,
+      "train_seconds": 99.39,
+      "history": {
+        "train_loss": [
+          0.33422,
+          0.25554,
+          0.25163,
+          0.25043,
+          0.24781,
+          0.24623,
+          0.24708,
+          0.24454,
+          0.24406,
+          0.24329,
+          0.24194,
+          0.24294,
+          0.24108,
+          0.24085,
+          0.24103,
+          0.24101,
+          0.24036,
+          0.23993,
+          0.23995,
+          0.2392,
+          0.23992,
+          0.23892,
+          0.23908,
+          0.2387
+        ],
+        "val_acc": [
+          0.99917,
+          0.99948,
+          0.99896,
+          0.9999,
+          0.9999,
+          0.99979,
+          0.99979,
+          0.99979,
+          0.99417,
+          0.99979,
+          0.9999,
+          0.9999,
+          0.99979,
+          0.99927,
+          0.99979,
+          0.99958,
+          0.9999,
+          0.99979,
+          0.99979,
+          0.99979,
+          0.99979,
+          0.99979,
+          0.99979,
+          0.99979
+        ],
+        "val_macro_f1": [
+          0.99775,
+          0.99839,
+          0.99818,
+          0.99972,
+          0.99972,
+          0.99944,
+          0.99963,
+          0.99939,
+          0.98501,
+          0.99944,
+          0.99972,
+          0.99972,
+          0.99944,
+          0.99804,
+          0.99944,
+          0.99847,
+          0.99972,
+          0.99944,
+          0.99944,
+          0.99944,
+          0.99944,
+          0.99944,
+          0.99944,
+          0.99944
+        ]
+      }
+    }
+  },
+  "checkpoint_sizes_kb": {
+    "corner_fc.pt": 2038.5,
+    "corner_dsnt.pt": 4458.8,
+    "bubble_plain.pt": 101.0,
+    "bubble_senet.pt": 816.3
+  },
+  "ablation1_corners": {
+    "corner_fc": {
+      "overall_mean_err_px": 6.957,
+      "overall_median_err_px": 5.956,
+      "overall_iou": 0.9713,
+      "success_under_12px": 0.88,
+      "fiducial_lock_rate": 0.9933,
+      "by_tier_mean_err_px": {
+        "clean": 4.232,
+        "normal": 6.512,
+        "hard": 10.125
+      },
+      "by_tier_iou": {
+        "clean": 0.9852,
+        "normal": 0.9727,
+        "hard": 0.9561
+      }
+    },
+    "corner_dsnt": {
+      "overall_mean_err_px": 3.374,
+      "overall_median_err_px": 2.708,
+      "overall_iou": 0.9846,
+      "success_under_12px": 0.9967,
+      "fiducial_lock_rate": 1.0,
+      "by_tier_mean_err_px": {
+        "clean": 3.203,
+        "normal": 3.066,
+        "hard": 3.853
+      },
+      "by_tier_iou": {
+        "clean": 0.9878,
+        "normal": 0.9863,
+        "hard": 0.9796
+      }
+    }
+  },
+  "ablation2_e2e": {
+    "otsu": {
+      "method": "Global Otsu Threshold",
+      "by_tier": {
+        "clean": {
+          "effective_fill_acc": 0.9928333333333333,
+          "effective_fill_precision": 0.9651539708265803,
+          "effective_fill_recall": 1.0,
+          "effective_fill_f1": 0.9822680412371134,
+          "erased_fpr": 0.10505836575875487,
+          "crossed_fpr": 1.0,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.67,
+          "mcq_acc": 0.9679999999999999,
+          "full_sheet_zero_error_rate": 0.14
+        },
+        "normal": {
+          "effective_fill_acc": 0.9039166666666667,
+          "effective_fill_precision": 0.6741620704285108,
+          "effective_fill_recall": 0.9995806248689453,
+          "effective_fill_f1": 0.8052364864864865,
+          "erased_fpr": 0.2529274004683841,
+          "crossed_fpr": 1.0,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.2,
+          "mcq_acc": 0.7815000000000001,
+          "full_sheet_zero_error_rate": 0.0
+        },
+        "hard": {
+          "effective_fill_acc": 0.663375,
+          "effective_fill_precision": 0.3678686972303322,
+          "effective_fill_recall": 0.9856236786469345,
+          "effective_fill_f1": 0.535769694880193,
+          "erased_fpr": 0.654843110504775,
+          "crossed_fpr": 0.9892008639308856,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.0,
+          "mcq_acc": 0.38425,
+          "full_sheet_zero_error_rate": 0.0
+        }
+      },
+      "overall": {
+        "effective_fill_acc": 0.853375,
+        "effective_fill_precision": 0.5750810372771474,
+        "effective_fill_recall": 0.9950921965925822,
+        "effective_fill_f1": 0.7289114860180262,
+        "erased_fpr": 0.5084592145015105,
+        "crossed_fpr": 0.992781520692974,
+        "total_bubbles": 72000,
+        "exam_id_exact_acc": 0.29,
+        "mcq_acc": 0.71125,
+        "full_sheet_zero_error_rate": 0.04666666666666667
+      }
+    },
+    "adaptive": {
+      "method": "Adaptive Local Threshold",
+      "by_tier": {
+        "clean": {
+          "effective_fill_acc": 0.9937916666666666,
+          "effective_fill_precision": 0.9704383282364933,
+          "effective_fill_recall": 0.9991603694374476,
+          "effective_fill_f1": 0.9845899265694488,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 1.0,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.74,
+          "mcq_acc": 0.971,
+          "full_sheet_zero_error_rate": 0.21
+        },
+        "normal": {
+          "effective_fill_acc": 0.971125,
+          "effective_fill_precision": 0.8949612403100775,
+          "effective_fill_recall": 0.968337177605368,
+          "effective_fill_f1": 0.9302044516064055,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 0.9963235294117647,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.25,
+          "mcq_acc": 0.8690000000000002,
+          "full_sheet_zero_error_rate": 0.0
+        },
+        "hard": {
+          "effective_fill_acc": 0.9041666666666667,
+          "effective_fill_precision": 0.744466800804829,
+          "effective_fill_recall": 0.7822410147991543,
+          "effective_fill_f1": 0.7628865979381444,
+          "erased_fpr": 0.007730786721236926,
+          "crossed_fpr": 0.9020878329733621,
+          "total_bubbles": 24000,
+          "exam_id_exact_acc": 0.02,
+          "mcq_acc": 0.6072500000000001,
+          "full_sheet_zero_error_rate": 0.0
+        }
+      },
+      "overall": {
+        "effective_fill_acc": 0.9563611111111111,
+        "effective_fill_precision": 0.8698370468905886,
+        "effective_fill_recall": 0.9169178994601416,
+        "effective_fill_f1": 0.8927571847907706,
+        "erased_fpr": 0.00513595166163142,
+        "crossed_fpr": 0.933589990375361,
+        "total_bubbles": 72000,
+        "exam_id_exact_acc": 0.33666666666666667,
+        "mcq_acc": 0.8157500000000001,
+        "full_sheet_zero_error_rate": 0.07
+      }
+    },
+    "plain_cnn": {
+      "method": "CornerDSNT + BubbleCNN-Plain",
+      "by_tier": {
+        "clean": {
+          "effective_fill_acc": 1.0,
+          "effective_fill_precision": 1.0,
+          "effective_fill_recall": 1.0,
+          "effective_fill_f1": 1.0,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9999583333333333,
+          "macro_f1": 0.9991342563613843,
+          "per_class_f1": {
+            "Blank": 0.9999734515623755,
+            "Filled": 1.0,
+            "Erased": 1.0,
+            "Crossed": 0.9965635738831615
+          },
+          "confusion_matrix": [
+            [
+              18833,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              4764,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              257,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              145
+            ]
+          ],
+          "exam_id_exact_acc": 1.0,
+          "mcq_acc": 1.0,
+          "full_sheet_zero_error_rate": 1.0
+        },
+        "normal": {
+          "effective_fill_acc": 0.9999583333333333,
+          "effective_fill_precision": 0.9997903563941299,
+          "effective_fill_recall": 1.0,
+          "effective_fill_f1": 0.9998951672083027,
+          "erased_fpr": 0.00117096018735363,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9966666666666667,
+          "macro_f1": 0.9878456428226853,
+          "per_class_f1": {
+            "Blank": 0.9977837003787348,
+            "Filled": 0.9998951672083027,
+            "Erased": 0.9537037037037037,
+            "Crossed": 1.0
+          },
+          "confusion_matrix": [
+            [
+              17783,
+              0,
+              50,
+              0
+            ],
+            [
+              0,
+              4769,
+              0,
+              0
+            ],
+            [
+              29,
+              1,
+              824,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              544
+            ]
+          ],
+          "exam_id_exact_acc": 1.0,
+          "mcq_acc": 0.9997499999999999,
+          "full_sheet_zero_error_rate": 0.99
+        },
+        "hard": {
+          "effective_fill_acc": 0.9977916666666666,
+          "effective_fill_precision": 0.994711233340385,
+          "effective_fill_recall": 0.9940803382663848,
+          "effective_fill_f1": 0.994395685735434,
+          "erased_fpr": 0.0018190086402910413,
+          "crossed_fpr": 0.0007199424046076314,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9915833333333334,
+          "macro_f1": 0.9868943580670939,
+          "per_class_f1": {
+            "Blank": 0.994188274364542,
+            "Filled": 0.994395685735434,
+            "Erased": 0.966884433430953,
+            "Crossed": 0.9921090387374462
+          },
+          "confusion_matrix": [
+            [
+              15567,
+              20,
+              85,
+              10
+            ],
+            [
+              18,
+              4702,
+              8,
+              2
+            ],
+            [
+              45,
+              4,
+              2146,
+              4
+            ],
+            [
+              4,
+              1,
+              1,
+              1383
+            ]
+          ],
+          "exam_id_exact_acc": 0.99,
+          "mcq_acc": 0.9914999999999999,
+          "full_sheet_zero_error_rate": 0.91
+        }
+      },
+      "overall": {
+        "effective_fill_acc": 0.99925,
+        "effective_fill_precision": 0.9981768459434822,
+        "effective_fill_recall": 0.9980368786370328,
+        "effective_fill_f1": 0.9981068573832561,
+        "erased_fpr": 0.0015105740181268882,
+        "crossed_fpr": 0.00048123195380173246,
+        "total_bubbles": 72000,
+        "four_class_acc": 0.9960694444444445,
+        "macro_f1": 0.9890265598977394,
+        "per_class_f1": {
+          "Blank": 0.9974958902014758,
+          "Filled": 0.9981068573832561,
+          "Erased": 0.9660230504415508,
+          "Crossed": 0.9944804415646747
+        },
+        "confusion_matrix": [
+          [
+            52183,
+            20,
+            135,
+            11
+          ],
+          [
+            18,
+            14235,
+            8,
+            2
+          ],
+          [
+            74,
+            5,
+            3227,
+            4
+          ],
+          [
+            4,
+            1,
+            1,
+            2072
+          ]
+        ],
+        "exam_id_exact_acc": 0.9966666666666667,
+        "mcq_acc": 0.9970833333333333,
+        "full_sheet_zero_error_rate": 0.9666666666666667
+      }
+    },
+    "no_fiducial": {
+      "method": "SmartOMR (w/o Fiducial Refine)",
+      "by_tier": {
+        "clean": {
+          "effective_fill_acc": 0.999375,
+          "effective_fill_precision": 0.998321091290661,
+          "effective_fill_recall": 0.9985306465155331,
+          "effective_fill_f1": 0.9984258579074404,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.999375,
+          "macro_f1": 0.9995069078357685,
+          "per_class_f1": {
+            "Blank": 0.9996017734356335,
+            "Filled": 0.9984258579074404,
+            "Erased": 1.0,
+            "Crossed": 1.0
+          },
+          "confusion_matrix": [
+            [
+              18826,
+              8,
+              0,
+              0
+            ],
+            [
+              7,
+              4757,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              257,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              145
+            ]
+          ],
+          "exam_id_exact_acc": 0.98,
+          "mcq_acc": 0.998,
+          "full_sheet_zero_error_rate": 0.95
+        },
+        "normal": {
+          "effective_fill_acc": 0.995625,
+          "effective_fill_precision": 0.9868475991649269,
+          "effective_fill_recall": 0.9911931222478507,
+          "effective_fill_f1": 0.9890155874045403,
+          "erased_fpr": 0.00234192037470726,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9946666666666667,
+          "macro_f1": 0.9918108835591904,
+          "per_class_f1": {
+            "Blank": 0.9965776481149012,
+            "Filled": 0.9890155874045403,
+            "Erased": 0.9853200234879624,
+            "Crossed": 0.9963302752293578
+          },
+          "confusion_matrix": [
+            [
+              17763,
+              61,
+              7,
+              2
+            ],
+            [
+              38,
+              4727,
+              3,
+              1
+            ],
+            [
+              13,
+              2,
+              839,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              543
+            ]
+          ],
+          "exam_id_exact_acc": 0.95,
+          "mcq_acc": 0.9832499999999998,
+          "full_sheet_zero_error_rate": 0.84
+        },
+        "hard": {
+          "effective_fill_acc": 0.9869583333333334,
+          "effective_fill_precision": 0.9627068929394511,
+          "effective_fill_recall": 0.9714587737843552,
+          "effective_fill_f1": 0.9670630327265075,
+          "erased_fpr": 0.010914051841746248,
+          "crossed_fpr": 0.007199424046076314,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.97775,
+          "macro_f1": 0.9684605138764429,
+          "per_class_f1": {
+            "Blank": 0.9849870908105696,
+            "Filled": 0.9670630327265075,
+            "Erased": 0.9574419139636532,
+            "Crossed": 0.9643500180050414
+          },
+          "confusion_matrix": [
+            [
+              15451,
+              144,
+              52,
+              35
+            ],
+            [
+              113,
+              4595,
+              12,
+              10
+            ],
+            [
+              90,
+              24,
+              2081,
+              4
+            ],
+            [
+              37,
+              10,
+              3,
+              1339
+            ]
+          ],
+          "exam_id_exact_acc": 0.9,
+          "mcq_acc": 0.9569999999999999,
+          "full_sheet_zero_error_rate": 0.7
+        }
+      },
+      "overall": {
+        "effective_fill_acc": 0.9939861111111111,
+        "effective_fill_precision": 0.9826214405360134,
+        "effective_fill_recall": 0.9870994881862161,
+        "effective_fill_f1": 0.9848553740687629,
+        "erased_fpr": 0.00785498489425982,
+        "crossed_fpr": 0.004812319538017324,
+        "total_bubbles": 72000,
+        "four_class_acc": 0.9905972222222222,
+        "macro_f1": 0.9805693673662731,
+        "per_class_f1": {
+          "Blank": 0.9941922665443985,
+          "Filled": 0.9848553740687629,
+          "Erased": 0.9680073126142597,
+          "Crossed": 0.9752225162376713
+        },
+        "confusion_matrix": [
+          [
+            52040,
+            213,
+            59,
+            37
+          ],
+          [
+            158,
+            14079,
+            15,
+            11
+          ],
+          [
+            103,
+            26,
+            3177,
+            4
+          ],
+          [
+            38,
+            10,
+            3,
+            2027
+          ]
+        ],
+        "exam_id_exact_acc": 0.9433333333333334,
+        "mcq_acc": 0.9794166666666668,
+        "full_sheet_zero_error_rate": 0.83
+      }
+    },
+    "ours": {
+      "method": "SmartOMR (Full: DSNT+Fid+SE)",
+      "by_tier": {
+        "clean": {
+          "effective_fill_acc": 1.0,
+          "effective_fill_precision": 1.0,
+          "effective_fill_recall": 1.0,
+          "effective_fill_f1": 1.0,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 1.0,
+          "macro_f1": 1.0,
+          "per_class_f1": {
+            "Blank": 1.0,
+            "Filled": 1.0,
+            "Erased": 1.0,
+            "Crossed": 1.0
+          },
+          "confusion_matrix": [
+            [
+              18834,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4764,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              257,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              145
+            ]
+          ],
+          "exam_id_exact_acc": 1.0,
+          "mcq_acc": 1.0,
+          "full_sheet_zero_error_rate": 1.0
+        },
+        "normal": {
+          "effective_fill_acc": 1.0,
+          "effective_fill_precision": 1.0,
+          "effective_fill_recall": 1.0,
+          "effective_fill_f1": 1.0,
+          "erased_fpr": 0.0,
+          "crossed_fpr": 0.0,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9999166666666667,
+          "macro_f1": 0.9996935825993876,
+          "per_class_f1": {
+            "Blank": 0.9999439210408254,
+            "Filled": 1.0,
+            "Erased": 0.9988304093567251,
+            "Crossed": 1.0
+          },
+          "confusion_matrix": [
+            [
+              17831,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              4769,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              854,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              544
+            ]
+          ],
+          "exam_id_exact_acc": 1.0,
+          "mcq_acc": 1.0,
+          "full_sheet_zero_error_rate": 1.0
+        },
+        "hard": {
+          "effective_fill_acc": 0.997875,
+          "effective_fill_precision": 0.9947134700782406,
+          "effective_fill_recall": 0.9945031712473573,
+          "effective_fill_f1": 0.9946083095464637,
+          "erased_fpr": 0.002273760800363802,
+          "crossed_fpr": 0.0014398848092152627,
+          "total_bubbles": 24000,
+          "four_class_acc": 0.9958333333333333,
+          "macro_f1": 0.9937627367160494,
+          "per_class_f1": {
+            "Blank": 0.9972569533044143,
+            "Filled": 0.9946083095464637,
+            "Erased": 0.9900226757369613,
+            "Crossed": 0.9931630082763584
+          },
+          "confusion_matrix": [
+            [
+              15633,
+              18,
+              25,
+              6
+            ],
+            [
+              21,
+              4704,
+              3,
+              2
+            ],
+            [
+              9,
+              5,
+              2183,
+              2
+            ],
+            [
+              7,
+              2,
+              0,
+              1380
+            ]
+          ],
+          "exam_id_exact_acc": 0.99,
+          "mcq_acc": 0.99275,
+          "full_sheet_zero_error_rate": 0.98
+        }
+      },
+      "overall": {
+        "effective_fill_acc": 0.9992916666666667,
+        "effective_fill_precision": 0.9982470901696817,
+        "effective_fill_recall": 0.9981771015915305,
+        "effective_fill_f1": 0.9982120946538124,
+        "erased_fpr": 0.0015105740181268882,
+        "crossed_fpr": 0.0009624639076034649,
+        "total_bubbles": 72000,
+        "four_class_acc": 0.9985833333333334,
+        "macro_f1": 0.996466722312203,
+        "per_class_f1": {
+          "Blank": 0.999159374880593,
+          "Filled": 0.9982120946538124,
+          "Erased": 0.9930660235152247,
+          "Crossed": 0.995429396199182
+        },
+        "confusion_matrix": [
+          [
+            52298,
+            18,
+            27,
+            6
+          ],
+          [
+            21,
+            14237,
+            3,
+            2
+          ],
+          [
+            9,
+            5,
+            3294,
+            2
+          ],
+          [
+            7,
+            2,
+            0,
+            2069
+          ]
+        ],
+        "exam_id_exact_acc": 0.9966666666666667,
+        "mcq_acc": 0.9975833333333333,
+        "full_sheet_zero_error_rate": 0.9933333333333333
+      }
+    }
+  },
+  "ablation3_risk_coverage": {
+    "overall": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "review_rate": 0.0,
+        "auto_accuracy": 0.9974305555555556,
+        "auto_error_rate": 0.002569444444444402
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.995625,
+        "review_rate": 0.004375000000000018,
+        "auto_accuracy": 0.9992327544116621,
+        "auto_error_rate": 0.0007672455883378504
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.9927083333333333,
+        "review_rate": 0.007291666666666696,
+        "auto_accuracy": 0.9995103182931094,
+        "auto_error_rate": 0.0004896817068905657
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.9893055555555555,
+        "review_rate": 0.01069444444444445,
+        "auto_accuracy": 0.9997192194300154,
+        "auto_error_rate": 0.00028078056998459555
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.9752083333333333,
+        "review_rate": 0.024791666666666656,
+        "auto_accuracy": 0.999857580289112,
+        "auto_error_rate": 0.00014241971088801986
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.0028472222222222223,
+        "review_rate": 0.9971527777777778,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      },
+      {
+        "threshold": 0.98,
+        "coverage": 6.944444444444444e-05,
+        "review_rate": 0.9999305555555555,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      },
+      {
+        "threshold": 0.99,
+        "coverage": 0.0,
+        "review_rate": 1.0,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      }
+    ],
+    "hard": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "review_rate": 0.0,
+        "auto_accuracy": 0.9922916666666667,
+        "auto_error_rate": 0.007708333333333317
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.988125,
+        "review_rate": 0.011874999999999969,
+        "auto_accuracy": 0.9976807927472064,
+        "auto_error_rate": 0.0023192072527935537
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.9797916666666666,
+        "review_rate": 0.020208333333333384,
+        "auto_accuracy": 0.998511588347863,
+        "auto_error_rate": 0.0014884116521369783
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.9695833333333334,
+        "review_rate": 0.030416666666666647,
+        "auto_accuracy": 0.9991405242801891,
+        "auto_error_rate": 0.0008594757198109315
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.9325,
+        "review_rate": 0.0675,
+        "auto_accuracy": 0.9995531724754245,
+        "auto_error_rate": 0.00044682752457547714
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.007916666666666667,
+        "review_rate": 0.9920833333333333,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      },
+      {
+        "threshold": 0.98,
+        "coverage": 0.00020833333333333335,
+        "review_rate": 0.9997916666666666,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      },
+      {
+        "threshold": 0.99,
+        "coverage": 0.0,
+        "review_rate": 1.0,
+        "auto_accuracy": 1.0,
+        "auto_error_rate": 0.0
+      }
+    ]
+  },
+  "ablation4_latency": {
+    "cpu_fp32": {
+      "corner_det": 11.325,
+      "rectify_roi": 33.896,
+      "bubble_cls": 28.579,
+      "decode_score": 0.26,
+      "total": 74.059,
+      "sheets_per_sec": 13.5
+    },
+    "gpu_fp32": {
+      "corner_det": 6.091,
+      "rectify_roi": 32.582,
+      "bubble_cls": 3.762,
+      "decode_score": 0.201,
+      "total": 42.636,
+      "sheets_per_sec": 23.5
+    },
+    "gpu_fp16": {
+      "corner_det": 7.094,
+      "rectify_roi": 32.67,
+      "bubble_cls": 3.445,
+      "decode_score": 0.191,
+      "total": 43.401,
+      "sheets_per_sec": 23.0
+    }
+  }
+}
